@@ -1,4 +1,5 @@
 {
+  "calico/couponFound-Y1": "0a50f4be8836",
   "calico/couponPraise-Y6": "b9ec15c00c67",
   "calico/forgive-C5": "0c86a2f3cf74",
   "calico/giveMoney-D1": "31b1b8d0c6a7",
@@ -1016,6 +1017,7 @@
   "seller-orange/reply-repeat-a8fe9b": "cb169bf4d682",
   "seller-orange/warn-6dab2d": "1e3732af9d1a",
   "seller-orange/warn-e8e31b": "94f100e9273e",
+  "tabby/couponFound-Y1": "50d6b0345c8b",
   "tabby/couponPraise-Y6": "366b878b778b",
   "tabby/forgive-T5": "845b8b5a6053",
   "tabby/giveMoney-D1": "c5c7149cd6ac",
@@ -1883,6 +1885,7 @@
   "tabby/timer-T30": "edb4c539175e",
   "tabby/timer-T60": "7ce21c1cc2be",
   "tabby/wrongPlace-J1": "13949cfcd400",
+  "white/couponFound-Y1": "5d5675397288",
   "white/couponPraise-Y6": "fdb2d83d4327",
   "white/forgive-W5": "83a0007acb5e",
   "white/giveList-C1": "e39a24ef20d4",
